@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'id.kasir.warung'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'id.kasir.warung'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
