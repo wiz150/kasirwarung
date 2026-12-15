@@ -20,7 +20,7 @@ import android.widget.EditText;
 public class MainActivity extends Activity {
     private static final String PREFS = "kasir";
     private static final String KEY_URL = "server";
-    private static final String DEFAULT_URL = "http://192.168.100.11:5000";
+    private static final String DEFAULT_URL = "https://kasir.prtflio.my.id";
     private static final int REQ_FILE = 1001;
 
     private WebView web;
@@ -89,7 +89,7 @@ public class MainActivity extends Activity {
         input.setText(prefs.getString(KEY_URL, DEFAULT_URL));
         new AlertDialog.Builder(this)
                 .setTitle("Alamat server KasirWarung")
-                .setMessage("Contoh: http://192.168.100.11:5000")
+                .setMessage("Contoh: https://kasir.prtflio.my.id")
                 .setView(input)
                 .setPositiveButton("Simpan", new android.content.DialogInterface.OnClickListener() {
                     @Override

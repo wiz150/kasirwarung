@@ -21,7 +21,7 @@ HP harus bisa menjangkau komputer ini. Jalankan dari `/home/dana/kasir`:
 .venv/bin/gunicorn --bind 0.0.0.0:5000 --workers 2 --threads 2 --timeout 120 app:app
 ```
 
-Alamat bawaan aplikasi: `http://192.168.100.11:5000`. Kalau IP berubah, buka menu ⋮ → **Ubah server** di aplikasi.
+Alamat bawaan aplikasi: `https://kasir.prtflio.my.id`. Kalau mau ke server lain, buka menu ⋮ → **Ubah server**.
 
 ## Pasang
 
